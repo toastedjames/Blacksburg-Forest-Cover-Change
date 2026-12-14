@@ -1,5 +1,7 @@
 # Forest land-cover change near Blacksburg
 
+![Forest cover near Blacksburg in 2004 and 2024, with a map of forest gains and losses](./forest_change.png)
+
 Open forest_change.png for the map. Load the two original cutouts and forest_change.tif in QGIS. The transition table lists all NLCD class pairs, pixel counts and areas.
 
 The study area is a 30 by 30 km pilot centered around Blacksburg in EPSG:5070. USGS Annual NLCD land cover from 2004 and 2024 was retrieved from the MRLC land-cover WCS on a shared 30 m grid. Forest comprises deciduous, evergreen and mixed forest (41, 42 and 43). Woody wetlands are treated as nonforest in this definition.
