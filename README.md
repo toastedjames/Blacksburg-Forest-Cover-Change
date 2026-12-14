@@ -13,3 +13,17 @@ Change codes are 0 stable nonforest, 1 stable forest, 2 forest to nonforest, 3 n
 Source: https://www.mrlc.gov/data-services-page
 WCS: https://www.mrlc.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs
 Bounds: 1348215,1673505,1378215,1703505
+
+## How to run
+
+Open `forest_change.png` for the before-and-after maps. In QGIS, load
+`nlcd2004.tif`, `nlcd2024.tif`, and `forest_change.tif`. Open `transitions.csv`
+to compare the area associated with each land-cover transition.
+
+To regenerate the outputs from the included GeoTIFFs, run these commands from
+the forest project folder:
+
+```powershell
+py -m pip install numpy matplotlib rasterio
+py .\build_forest.py . .
+```
